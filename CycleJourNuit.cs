@@ -13,6 +13,7 @@ public class CycleJourNuit : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-      transform.Rotate(Vector3.right * vitesseDuCycle * Time.deltaTime);  
+      transform.Rotate(Vector3.right * vitesseDuCycle * Time.deltaTime);
+      //c'est pour créer un cycle jours/nuits.   
     }
 }
